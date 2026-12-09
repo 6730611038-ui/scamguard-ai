@@ -1,0 +1,31 @@
+id,message,label,source
+1,แจ้งเลื่อนประชุมเป็นวันศุกร์ เวลา 9 โมง,low,synthetic scenario
+2,ขอบคุณที่เข้าร่วมกิจกรรมวันนี้,low,synthetic scenario
+3,พรุ่งนี้ห้องสมุดปิดทำความสะอาด,low,synthetic scenario
+4,ส่งงานในระบบ LMS ตามกำหนดเดิม,low,synthetic scenario
+5,แม่ฝากซื้อไข่กลับบ้าน,low,synthetic scenario
+6,ร้านเปิดตามปกติวันจันทร์,low,synthetic scenario
+7,แจ้งปรับเปลี่ยนห้องเรียนเป็น B203,low,synthetic scenario
+8,ทีมงานส่งสรุปประชุมในกลุ่มแล้ว,low,synthetic scenario
+9,เพื่อนถามว่าว่างกินข้าวเที่ยงไหม,low,synthetic scenario
+10,ประกาศหยุดบริการน้ำชั่วคราวในอาคาร,low,synthetic scenario
+11,มีพัสดุตกค้าง กรุณาติดต่อผู้ส่ง,medium,synthetic scenario
+12,พบรายการผิดปกติในบัญชี โปรดตรวจสอบ,medium,synthetic scenario
+13,มีเอกสารสำคัญรอรับ กรุณาติดต่อกลับ,medium,synthetic scenario
+14,คุณได้รับสิทธิพิเศษจากโครงการ กรุณาสอบถามรายละเอียด,medium,synthetic scenario
+15,มีผู้แจ้งชื่อคุณเป็นผู้ติดต่อฉุกเฉิน กรุณาโทรกลับ,medium,synthetic scenario
+16,แจ้งเปลี่ยนช่องทางติดต่อของร้านค้า,medium,synthetic scenario
+17,มีค่าบริการที่ยังไม่ได้ตรวจสอบ กรุณาติดต่อฝ่ายบริการ,medium,synthetic scenario
+18,ฝ่ายบุคคลแจ้งมีตำแหน่งงานใหม่ สนใจติดต่อกลับ,medium,synthetic scenario
+19,ระบบแจ้งว่าข้อมูลบัญชีต้องได้รับการอัปเดต,medium,synthetic scenario
+20,มีคนส่งข้อความขอให้ช่วยรับพัสดุแทนโดยไม่บอกชื่อ,medium,synthetic scenario
+21,คุณได้รับเงินรางวัล โอนค่าธรรมเนียมก่อนรับเงิน,high,synthetic scenario
+22,แจ้งรหัส OTP ให้เจ้าหน้าที่เพื่อยกเลิกรายการ,high,synthetic scenario
+23,บัญชีจะถูกปิดวันนี้ ส่งรหัสผ่านให้เราทันที,high,synthetic scenario
+24,สมัครงานออนไลน์ ต้องโอนเงินประกันก่อนเริ่มงาน,high,synthetic scenario
+25,ลงทุนรับผลตอบแทนแน่นอน 30 เปอร์เซ็นต์ต่อวัน โอนตอนนี้,high,synthetic scenario
+26,อ้างเป็นตำรวจ ขอให้โอนเงินเข้าบัญชีเพื่อตรวจสอบ,high,synthetic scenario
+27,คนรู้จักอ้างว่าเปลี่ยนเบอร์ ขอให้โอนเงินด่วนและห้ามโทรหา,high,synthetic scenario
+28,กู้เงินไม่ต้องตรวจเครดิต จ่ายค่าปลดล็อกวงเงินก่อน,high,synthetic scenario
+29,ติดตั้งแอปควบคุมเครื่องตามคำแนะนำของเจ้าหน้าที่เพื่อคืนเงิน,high,synthetic scenario
+30,ส่งเลขบัตรและรหัสหลังบัตรมาเพื่อรับของฟรี,high,synthetic scenario
